@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table,forms and click me stuff</title>
+</head>
+
+<body>
+    <h3>Store Hours</h3>
+
+    <table border="3" style="background-color: black;">
+        <tr align="center"> <!--tr tags are called Table Rows-->
+            <th width="100" style="background-color: lightcyan;">Sunday</th> <!--th tags are the table headers-->
+            <th width="100" style="background-color: lightblue;">Monday</th>
+            <th width="100" style="background-color: lightyellow;">Tuesday</th>
+            <th width="100" style="background-color: lightgray;">Wednesday</th>
+            <th width="100" style="background-color: lightsteelblue;">Thursday</th>
+            <th width="100" style="background-color: lightcoral;">Friday</th>
+            <th width="100" style="background-color: lightsalmon;">Saturday</th>
+        </tr>
+
+        <tr align="center">
+            <td width="100" style="background-color: lightcyan;">Closed</td> <!--td tags are called Table Data-->
+            <td width="100" style="background-color: lightblue;">9-5</td>
+            <td width="100" style="background-color: lightyellow;">9-5</td>
+            <td width="100" style="background-color: lightgray;">9-5</td>
+            <td width="100" style="background-color: lightsteelblue;">9-5</td>
+            <td width="100" style="background-color: lightcoral;">9-5</td>
+            <td width="100" style="background-color: lightsalmon;">10-12</td>
+        </tr>
+
+    </table>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+
+    <a href="video.html">
+        <button style="background-color: aliceblue; font-size:27px; color:lightcoral; border-radius: 25px;">
+            <!--Used to create buttons-->Click Meeee </button>
+    </a>
+
+    <!--<p id="greeting">Yo, what's up?</p>
+
+    <script>
+        function doSomething(){
+            document.getElementById("greeting")
+
+        }
+    </script>-->
+    <br>
+    <br>
+    <br>
+    <br>
+    <form action="index.php" method="Post" enctype="multipart/form-data" style="background-color: lavenderblush; "> <!--encryption type for large files...breaks the file and then assembles it again-->
+        <!--note that you'll need an action if it is an original form submission process...and the input will be sent to a "php attribute"...also, there is a "method attribute which specifies wheter its a "GET": insensitive data or "POST": post is used for confidential information   -->
+        <label for="Username">Username: </label>
+        <input type="text" ; placeholder="Raymond Reddignton"style="background-color: azure;" id="Username" minlength="6" maxlength="16" required>
+        <!--Some attributes: 1. required: means that form or thingy must be filled...2. "minlength and maxlength: to set minumum or maximum characters that can be inputed into a text box"...3. "Placeholders: to give idea of what we want to the user"...4. pattern:...5. value: default for numbers...6. radio: whichever radio button you'd like in the same group needs to share a title together, using a name attribute-->
+        <br> 
+        <label for="password">Password: </label>
+         <input type="password"; style="background-color: azure;" minlength="6" maxlength="16" required>
+        <br>
+
+        <label for="email">Email: </label>
+        <input type="email"; id="email" placeholder="Raymond001@gmail.com" style="background-color: azure;" required>
+        <br>
+
+        <label for="phone">Contact Info: </label>
+        <input type="phone"; id="tel" placeholder="123-456-7890 "; style="background-color: azure;"   maxlength="12" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" required>
+        <br>
+
+        <label for="date of birth">Date of birth: </label>
+          <input type="date"; id="bday" style="background-color: azure;" required>
+          <br>
+
+          <label for="quantity">Quantity: </label>
+          <input type="number"; id="quantity"; value="1" style="background-color: azure;" min="0"; max="100"; required>
+          <br>
+
+           <label for="title">Title: </label>
+
+           <label for="Mr.">Mr. </label>
+           <input type="radio" id="Mr." value="Mr." name="title"> <!--radio tags for fancy circle thingy-->
+           <label for="Mrs.">Mrs. </label>
+           <input type="radio" id="Mrs." value="Mrs."name="title">
+           <label for="PhD.">PhD. </label>
+           <input type="radio" id="PhD." value="PhD."name="title">
+           <br>
+
+           <label for="payment">Payment:</label>
+           <select id="Payment"> <!--select elements for dropdown menu-->
+            <option value="Opay">Opay</option>
+            <option value="Verve">Verve</option>
+            <option value="Mastercard">Mastercard</option>
+            <option value="GiftCard">GiftCard</option>
+           </select>
+           <br>
+
+            <label for="subscribe">Subscribe:</label>
+            <input type="checkbox" id="subscribe">
+            <br>
+
+            <label for="comment">Comment:</label>
+            <textarea id="comment" rows="3" columns="25"></textarea>
+            <br>
+
+             <label for="file">File:</label>
+             <input type="file" id="file" accept="image/png, image/jpeg, PDF, docx, wav">
+             <br> 
+
+     <input type="reset"; style="background-color: lightgoldenrodyellow;"><br> 
+        <input type="submit"; style="background-color: lightgoldenrodyellow;" >
+    </form>
+      
+</body>
+
+</html>
